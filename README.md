@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-  <img src="assets/banner-light.png" alt="Aryan Patil, final-year CS student who turns ideas into products. Set on a glass card over code that describes Aryan." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-2-dark.png">
+  <img src="assets/banner-2-light.png" alt="Aryan Patil, final-year CS student who turns ideas into products. Set on a glass card over code that describes Aryan." width="100%">
 </picture>
 
 I build full-stack web apps and open-source tools. Each one starts from a problem I wanted solved, and ships with tests and a page you can try it on.
