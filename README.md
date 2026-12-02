@@ -1,15 +1,15 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-  <img src="assets/banner-light.png" alt="Aryan Patil, final-year computer science student, turning ideas into products people can use. Set on a glass card over code that describes Aryan." width="100%">
+  <img src="assets/banner-light.png" alt="Aryan Patil, final-year CS student who turns ideas into products. Set on a glass card over code that describes Aryan." width="100%">
 </picture>
 
 I build full-stack web apps and open-source tools. Each one starts from a problem I wanted solved, and ships with tests and a page you can try it on.
 
 ## Open source
 
-- **[glass-everywhere](https://github.com/AryanPatil5/glass-everywhere)** · [try it](https://aryanpatil5.github.io/glass-everywhere/)
+- **[glass-everywhere](https://github.com/AryanPatil5/glass-everywhere)** · [try it](https://aryanpatil5.github.io/glass-everywhere/)<br>
   Apple-style liquid glass for every browser and every stack, plus an audit that checks people can still read it. An agent skill, an npm package and a live playground.
-- **[openbezels](https://github.com/AryanPatil5/openbezels)** · [try it](https://aryanpatil5.github.io/openbezels/)
+- **[openbezels](https://github.com/AryanPatil5/openbezels)** · [try it](https://aryanpatil5.github.io/openbezels/)<br>
   License-clean, code-drawn device frames for App Store and Google Play screenshots. SVG, React and a one-line CLI.
 
 ## Now
