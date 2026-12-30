@@ -1,79 +1,35 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><title>cards</title>
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>README images</title>
 <link rel="stylesheet" href="glass.css">
 <style>
-:root{color-scheme:light dark;--ground:#f5f7fb;--stripe:#e7eaf3;--ink:#0b0b0f;--dim:#a9afbd;--kw:#8a2fc9;--fn:#1f4bff;--str:#0b7a4b;--line:rgb(0 0 0/.08)}
-@media(prefers-color-scheme:dark){:root{--ground:#0d1017;--stripe:#171b23;--ink:#f4f5f8;--dim:#4a505e;--kw:#c792ea;--fn:#82a2ff;--str:#3ddc97;--line:rgb(255 255 255/.12)}}
-*{box-sizing:border-box;margin:0}body{background:transparent;font-family:system-ui,-apple-system,sans-serif;width:1300px;padding:20px;color:var(--ink)}
-.card{position:relative;width:420px;height:420px;border-radius:44px;overflow:hidden;display:inline-block;margin:10px;background:var(--ground)}
-.card::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 1px var(--line);pointer-events:none}
-.chart{position:absolute;inset:0;display:grid;grid-template-columns:repeat(4,105px);background:#1f4bff}
-.chart i{width:105px;height:105px}
-.a{background:radial-gradient(circle closest-side,#ffc21a 0 99%,transparent) #1f4bff}
-.b{background:repeating-linear-gradient(45deg,#fff 0 10px,#ff4b2b 10px 20px)}
-.c{background:radial-gradient(circle farthest-side at 100% 100%,#12a67c 0 99%,transparent) #ffc21a}
-.d{background:repeating-radial-gradient(circle,#0b0b0f 0 8px,#fff 8px 16px)}
-.e{background:#ff4b2b}.f{background:linear-gradient(90deg,#1f4bff 50%,#fff 0)}
-.g{background:conic-gradient(#0b0b0f 25%,#ffc21a 0 50%,#0b0b0f 0 75%,#ffc21a 0) 0 0/50% 50%}
-.h{background:radial-gradient(circle farthest-side at 0 100%,#fff 0 99%,transparent) #12a67c}
-.k{background:repeating-linear-gradient(0deg,#1f4bff 0 11px,#ffc21a 11px 22px)}
-.m{background:radial-gradient(circle closest-side,#ff4b2b 0 55%,#fff 56% 99%,transparent) #12a67c}
-.panel{--glass-radius:32px;position:absolute;left:16px;right:16px;bottom:16px;padding:22px 24px 23px}
-.full{top:16px}#tools,#now{height:356px}
-h2{font-size:30px;line-height:1.05;letter-spacing:-.035em;font-weight:750;display:flex;align-items:center;gap:11px}
-.panel p{font-size:18.5px;line-height:1.35;font-weight:500;margin-top:10px;letter-spacing:-.01em}
-.orb{--glass-radius:65px;position:absolute;width:130px;height:130px;right:30px;top:36px}
-.peach{background:#edccbe}
-@media(prefers-color-scheme:dark){.peach{background:#4a2740}}
-.peach img.dev{position:absolute;width:158px}
-.code{position:absolute;inset:0;padding-top:10px;font:15px/28px ui-monospace,SFMono-Regular,Menlo,monospace;white-space:pre;background:repeating-linear-gradient(var(--stripe) 0 28px,transparent 28px 56px) 0 10px}
-.code b{font-weight:400;color:var(--kw)}.code u{text-decoration:none;color:var(--str)}.code s{text-decoration:none;color:var(--fn)}.code em{color:var(--dim);font-style:normal;display:inline-block;width:40px;text-align:right;margin-right:18px}
-dl{margin-top:16px;font-size:18.5px;line-height:1.35;letter-spacing:-.01em}dt{font-weight:700;margin-top:13px}dd{margin:1px 0 0;font-weight:500}
-.pill{position:relative;display:inline-block;width:150px;height:52px;border-radius:26px;overflow:hidden;margin:10px;background:var(--ground)}
-.pill .chart{grid-template-columns:repeat(3,52px)}.pill .chart i{width:52px;height:52px}
-.pill .glass{--glass-radius:22px;position:absolute;inset:4px;display:grid;place-items:center;font-size:18px;font-weight:650;letter-spacing:-.015em}
-.banner{width:1280px;height:400px;border-radius:44px;overflow:hidden;background-size:cover;background-image:url(../assets/banner-2-light.png);position:relative}
-.banner::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 1px var(--line)}
-@media(prefers-color-scheme:dark){.banner{background-image:url(../assets/banner-2-dark.png)}}
+  :root { color-scheme: light dark; --tile: #f5f5f7; --ink: #1d1d1f; --quiet: #5c5c63; --blue: #1f4bff; --bar: #dcdee6; --line: rgb(0 0 0 / .08); }
+  @media (prefers-color-scheme: dark) { :root { --tile: #17191f; --ink: #f5f5f7; --quiet: #a6a8b0; --blue: #5b7cff; --bar: #2b2e38; --line: rgb(255 255 255 / .12); } }
+  * { box-sizing: border-box; margin: 0; }
+  body { width: 1320px; padding: 20px; background: transparent; font-family: system-ui, -apple-system, sans-serif; }
+  .banner { position: relative; width: 1280px; height: 400px; border-radius: 44px; overflow: hidden; background: url(../assets/banner-2-light.png) 0 0 / cover; }
+  @media (prefers-color-scheme: dark) { .banner { background-image: url(../assets/banner-2-dark.png); } }
+  .banner::after { content: ""; position: absolute; inset: 0; border-radius: inherit; box-shadow: inset 0 0 0 1px var(--line); }
+  /* One tile per project: a name, one line, one object. */
+  .tile { position: relative; display: inline-block; width: 420px; height: 420px; margin: 20px 10px; border-radius: 32px; overflow: hidden; background: var(--tile); color: var(--ink); text-align: center; }
+  h2 { margin-top: 38px; font-size: 32px; line-height: 1.1; letter-spacing: -.03em; font-weight: 700; }
+  .tile p { margin-top: 8px; font-size: 19px; line-height: 1.3; letter-spacing: -.01em; color: var(--quiet); }
+  .bars { position: absolute; inset: 154px 0 0; background: repeating-linear-gradient(var(--bar) 0 14px, transparent 14px 38px) 0 12px; }
+  /* The one line in color, so the bend is easy to see. */
+  .bars::after { content: ""; position: absolute; left: 0; right: 0; top: 126px; height: 14px; background: var(--blue); }
+  .lens { --glass-radius: 95px; position: absolute; left: 115px; top: 184px; width: 190px; height: 190px; }
+  .phone { position: absolute; left: 105px; top: 144px; width: 210px; }
 </style>
 <div class="banner" id="banner"></div>
-<div class="card" id="glass-everywhere"><div class="chart"><i class="a"></i><i class="b"></i><i class="c"></i><i class="d"></i><i class="k"></i><i class="m"></i><i class="g"></i><i class="e"></i><i class="h"></i><i class="f"></i><i class="a"></i><i class="b"></i><i class="e"></i><i class="c"></i><i class="k"></i><i class="h"></i></div>
-<div class="orb glass" data-orb></div>
-<div class="panel glass"><h2><img src="ge.svg" width="32" height="32" alt="">glass-everywhere</h2><p>Liquid glass for every browser and stack, plus an audit that checks people can still read it.</p></div></div>
-<div class="card peach" id="openbezels"><img class="dev" src="pixel-11-pro-olive.png" style="left:14px;top:64px" alt=""><img class="dev" src="iphone-18-pro-max-burgundy.png" style="right:14px;top:64px" alt=""><img class="dev" src="iphone-18-pro-silver.png" style="left:125px;top:26px;width:170px" alt="">
-<div class="panel glass"><h2><img src="ob.svg" width="32" height="32" alt="">openbezels</h2><p>License-clean, code-drawn device frames for App Store and Google Play screenshots.</p></div></div>
-<br>
-<div class="card" id="tools"><div class="code"><em>1</em><b>import</b> { useState } <b>from</b> <u>"react"</u>;
-<em>2</em><b>import</b> express <b>from</b> <u>"express"</u>;
-<em>3</em><b>import</b> { Pool } <b>from</b> <u>"pg"</u>;
-<em>4</em>
-<em>5</em><b>const</b> app = <s>express</s>();
-<em>6</em><b>const</b> db = <b>new</b> <s>Pool</s>();
-<em>7</em>
-<em>8</em>app.<s>get</s>(<u>"/projects"</u>, <b>async</b> (q, r) =&gt; {
-<em>9</em>  r.<s>json</s>(<b>await</b> db.<s>query</s>(sql));
-<em>10</em>});
-
-
-
-</div><div class="panel full glass"><h2>Tools I use most</h2><dl><dt>Frontend</dt><dd>TypeScript, React, Next.js</dd><dt>Backend</dt><dd>Node.js, Python, FastAPI</dd><dt>Data</dt><dd>PostgreSQL, MongoDB</dd><dt>Cloud</dt><dd>AWS, Docker</dd></dl></div></div>
-<div class="card" id="now"><div class="code"><em>1</em><b>const</b> now = {
-<em>2</em>  <s>learning</s>: [
-<em>3</em>    <u>"React"</u>, <u>"TypeScript"</u>,
-<em>4</em>    <u>"AWS"</u>, <u>"Docker"</u>,
-<em>5</em>    <u>"system design"</u>,
-<em>6</em>  ],
-<em>7</em>  <s>lookingFor</s>: [
-<em>8</em>    <u>"collaborators"</u>,
-<em>9</em>    <u>"useful products"</u>,
-<em>10</em>    <u>"open source"</u>,
-
-
-
-</div><div class="panel full glass"><h2>Now</h2><dl><dt>Learning</dt><dd>Advanced React, TypeScript, AWS, Docker and system design</dd><dt>Looking for</dt><dd>Collaborators on useful products and open-source projects</dd></dl></div></div>
-<br>
-<div class="pill" id="linkedin"><div class="chart"><i class="a"></i><i class="f"></i><i class="b"></i></div><div class="glass">LinkedIn</div></div>
-<div class="pill" id="email"><div class="chart"><i class="c"></i><i class="h"></i><i class="a"></i></div><div class="glass">Email</div></div>
-<div class="pill" id="instagram"><div class="chart"><i class="e"></i><i class="m"></i><i class="c"></i></div><div class="glass">Instagram</div></div>
-<script src="glass.js"></script><script>
-document.querySelectorAll(".glass").forEach(e=>GlassEverywhere.apply(e,e.matches("[data-orb]")?{variant:"clear",profile:"circle",bezel:36,thickness:70}:e.closest(".pill")?{bezel:12,thickness:30}:{bezel:28,thickness:70}));
-</script></html>
+<div class="tile" id="glass-everywhere">
+  <h2>glass-everywhere</h2><p>Liquid glass people can still read.</p>
+  <div class="bars"></div><div class="lens glass"></div>
+</div>
+<div class="tile" id="openbezels">
+  <h2>openbezels</h2><p>Device frames, drawn in code.</p>
+  <img class="phone" src="iphone-18-pro-silver.png" alt="">
+</div>
+<script src="glass.js"></script>
+<script>GlassEverywhere.apply(document.querySelector(".lens"), { variant: "clear", profile: "circle", bezel: 60, thickness: 90 });</script>
+</html>

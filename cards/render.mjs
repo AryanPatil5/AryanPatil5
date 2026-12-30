@@ -4,7 +4,7 @@ import { fileURLToPath } from "node:url";
 import { chromium } from "playwright";
 
 const out = fileURLToPath(new URL("../assets/glass/", import.meta.url));
-const ids = ["banner", "glass-everywhere", "openbezels", "tools", "now", "linkedin", "email", "instagram"];
+const ids = ["banner", "glass-everywhere", "openbezels"];
 const browser = await chromium.launch({ channel: "chrome" });
 for (const theme of ["light", "dark"]) {
   const page = await browser.newPage({ viewport: { width: 1340, height: 1500 }, colorScheme: theme, deviceScaleFactor: 2 });
