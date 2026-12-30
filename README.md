@@ -12,12 +12,16 @@ I build full-stack web apps and open-source tools. Each one starts from a proble
 <a href="https://aryanpatil5.github.io/glass-everywhere/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/glass/glass-everywhere-dark.png"><img src="assets/glass/glass-everywhere-light.png" alt="Try glass-everywhere, liquid glass people can still read" width="100%"></picture></a>
 <a href="https://www.npmjs.com/package/glass-everywhere"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/npm/d18m/glass-everywhere?style=flat-square&amp;label=&amp;color=rgba%280%2C0%2C0%2C0%29"><img src="https://img.shields.io/npm/d18m/glass-everywhere?style=flat-square&amp;label=&amp;color=rgba%28255%2C255%2C255%2C0%29" alt="Live npm download count for glass-everywhere" width="124"></picture></a><br>
 <b>npm downloads</b><br>
+<a href="https://github.com/AryanPatil5/glass-everywhere/stargazers"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/github/stars/AryanPatil5/glass-everywhere?style=flat-square&amp;label=%E2%98%85&amp;color=rgba%280%2C0%2C0%2C0%29&amp;labelColor=rgba%280%2C0%2C0%2C0%29"><img src="https://img.shields.io/github/stars/AryanPatil5/glass-everywhere?style=flat-square&amp;label=%E2%98%85&amp;color=rgba%28255%2C255%2C255%2C0%29&amp;labelColor=rgba%28255%2C255%2C255%2C0%29" alt="Live GitHub star count for glass-everywhere" width="124"></picture></a><br>
+<b>GitHub stars</b><br>
 <a href="https://github.com/AryanPatil5/glass-everywhere">View source</a>
 </td>
 <td align="center" width="50%">
 <a href="https://aryanpatil5.github.io/openbezels/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/glass/openbezels-dark.png"><img src="assets/glass/openbezels-light.png" alt="Try openbezels, device frames drawn in code" width="100%"></picture></a>
 <a href="https://www.npmjs.com/package/openbezels"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/npm/d18m/openbezels?style=flat-square&amp;label=&amp;color=rgba%280%2C0%2C0%2C0%29"><img src="https://img.shields.io/npm/d18m/openbezels?style=flat-square&amp;label=&amp;color=rgba%28255%2C255%2C255%2C0%29" alt="Live npm download count for openbezels" width="124"></picture></a><br>
 <b>npm downloads</b><br>
+<a href="https://github.com/AryanPatil5/openbezels/stargazers"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/github/stars/AryanPatil5/openbezels?style=flat-square&amp;label=%E2%98%85&amp;color=rgba%280%2C0%2C0%2C0%29&amp;labelColor=rgba%280%2C0%2C0%2C0%29"><img src="https://img.shields.io/github/stars/AryanPatil5/openbezels?style=flat-square&amp;label=%E2%98%85&amp;color=rgba%28255%2C255%2C255%2C0%29&amp;labelColor=rgba%28255%2C255%2C255%2C0%29" alt="Live GitHub star count for openbezels" width="124"></picture></a><br>
+<b>GitHub stars</b><br>
 <a href="https://github.com/AryanPatil5/openbezels">View source</a>
 </td>
 </tr>
